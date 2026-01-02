@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact — ComplySquare</title>
+  <meta name="description" content="Contact ComplySquare."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="ComplySquare home">
+        <span class="logo-mark">CS</span><span>ComplySquare</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="pricing.html">Pricing</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="blog.html">Blog</a>
+        <a data-nav href="contact.html">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn ghost" href="contact.html">Talk to an Expert</a>
+        <button class="menu-btn" data-menu-btn aria-expanded="false" aria-controls="mobileNav">Menu</button>
+      </div>
+    </div>
+    <div id="mobileNav" class="mobile-nav" data-mobile-nav>
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="services.html">Services</a>
+      <a data-nav href="pricing.html">Pricing</a>
+      <a data-nav href="about.html">About</a>
+      <a data-nav href="blog.html">Blog</a>
+      <a data-nav href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+<section class="page-hero"><div class="container">
+  <div class="breadcrumb">Home / Contact</div>
+  <h1 class="page-title">Contact</h1>
+  <p class="p">Tell us what you need — we’ll respond with next steps.</p>
+</div></section>
+<main class="section"><div class="container">
+  <div class="grid-2">
+    <div class="card">
+      <h3>Get a callback</h3>
+      <p class="p">Share your details and we’ll reach out.</p>
+      <form class="form" data-demo-form>
+        <div class="inline">
+          <input class="input" required placeholder="Your name"/>
+          <input class="input" required placeholder="Mobile"/>
+        </div>
+        <input class="input" required type="email" placeholder="Email"/>
+        <select class="input" required>
+          <option value="" selected disabled>What do you need?</option>
+          <option>MCA filings</option><option>Annual compliance plan</option><option>Startup setup</option><option>Compliance ops</option><option>Other</option>
+        </select>
+        <textarea class="input" rows="5" placeholder="Briefly describe your requirement..."></textarea>
+        <button class="btn primary" type="submit">Submit</button>
+        <div class="small">Demo form — connect to Formspree/Google Forms/custom API.</div>
+      </form>
+    </div>
+    <div class="card">
+      <h3>Quick info</h3>
+      <p class="p">Replace with your real details.</p>
+      <ul class="ul">
+        <li><span class="tick">✓</span> Email: hello@complysquare.com</li>
+        <li><span class="tick">✓</span> Phone: +91 XXXXX XXXXX</li>
+        <li><span class="tick">✓</span> Hours: Mon–Sat, 10 AM – 7 PM</li>
+        <li><span class="tick">✓</span> Location: India (Remote-first)</li>
+      </ul>
+      <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap">
+        <a class="btn ghost" href="pricing.html">View pricing</a>
+        <a class="btn ghost" href="services.html">Explore services</a>
+      </div>
+    </div>
+  </div>
+</div></main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand"><span class="logo-mark">CS</span><span>ComplySquare</span></div>
+        <small>Seamless compliance for startups and growing businesses.</small>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <div style="display:grid; gap:8px">
+          <a href="about.html">About</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <div style="display:grid; gap:8px">
+          <a href="services.html#MCA">MCA Filings</a>
+          <a href="services.html#Startup">Startup Services</a>
+          <a href="services.html#Ops">Compliance Ops</a>
+        </div>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <div style="display:grid; gap:8px">
+          <a href="contact.html">Privacy</a>
+          <a href="contact.html">Terms</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:18px; padding-top:18px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px">
+      <small>© <span id="y"></span> ComplySquare. All rights reserved.</small>
+      <small>Made for clarity & compliance.</small>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

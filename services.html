@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Services — ComplySquare</title>
+  <meta name="description" content="Services for MCA compliance and startups."/>
+  <link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="ComplySquare home">
+        <span class="logo-mark">CS</span><span>ComplySquare</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a data-nav href="index.html">Home</a>
+        <a data-nav href="services.html">Services</a>
+        <a data-nav href="pricing.html">Pricing</a>
+        <a data-nav href="about.html">About</a>
+        <a data-nav href="blog.html">Blog</a>
+        <a data-nav href="contact.html">Contact</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn ghost" href="contact.html">Talk to an Expert</a>
+        <button class="menu-btn" data-menu-btn aria-expanded="false" aria-controls="mobileNav">Menu</button>
+      </div>
+    </div>
+    <div id="mobileNav" class="mobile-nav" data-mobile-nav>
+      <a data-nav href="index.html">Home</a>
+      <a data-nav href="services.html">Services</a>
+      <a data-nav href="pricing.html">Pricing</a>
+      <a data-nav href="about.html">About</a>
+      <a data-nav href="blog.html">Blog</a>
+      <a data-nav href="contact.html">Contact</a>
+    </div>
+  </div>
+</header>
+<section class="page-hero"><div class="container">
+  <div class="breadcrumb">Home / Services</div>
+  <h1 class="page-title">Services</h1>
+  <p class="p">Pick what you need — or request a custom compliance plan.</p>
+</div></section>
+<main class="section"><div class="container">
+  <div class="grid-2">
+    <div class="card" id="MCA"><div class="pill">MCA</div><h3>MCA Filings & Compliance</h3>
+      <p>Annual and event-based filing assistance with checklist + status updates.</p>
+      <ul class="ul">
+        <li><span class="tick">✓</span> Annual compliance support</li>
+        <li><span class="tick">✓</span> Director KYC guidance</li>
+        <li><span class="tick">✓</span> Event filings support</li>
+      </ul>
+    </div>
+    <div class="card" id="Startup"><div class="pill">Startups</div><h3>Startup Setup</h3>
+      <p>Formation and compliance foundations for early-stage companies.</p>
+      <ul class="ul">
+        <li><span class="tick">✓</span> Incorporation assistance</li>
+        <li><span class="tick">✓</span> Compliance planning</li>
+        <li><span class="tick">✓</span> Documentation basics</li>
+      </ul>
+    </div>
+    <div class="card" id="Ops"><div class="pill">Ops</div><h3>Compliance Operations</h3>
+      <p>Reminders, document hub, and workflow support across the year.</p>
+      <ul class="ul">
+        <li><span class="tick">✓</span> Compliance calendar</li>
+        <li><span class="tick">✓</span> Doc collection flow</li>
+        <li><span class="tick">✓</span> Status updates</li>
+      </ul>
+    </div>
+    <div class="card"><div class="pill">Custom</div><h3>Custom Plan</h3>
+      <p>Tell us your entity details. We’ll map obligations and next steps.</p>
+      <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn primary" href="contact.html">Request a plan</a>
+        <a class="btn ghost" href="pricing.html">See pricing</a>
+      </div>
+    </div>
+  </div>
+</div></main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand"><span class="logo-mark">CS</span><span>ComplySquare</span></div>
+        <small>Seamless compliance for startups and growing businesses.</small>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <div style="display:grid; gap:8px">
+          <a href="about.html">About</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <div style="display:grid; gap:8px">
+          <a href="services.html#MCA">MCA Filings</a>
+          <a href="services.html#Startup">Startup Services</a>
+          <a href="services.html#Ops">Compliance Ops</a>
+        </div>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <div style="display:grid; gap:8px">
+          <a href="contact.html">Privacy</a>
+          <a href="contact.html">Terms</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:18px; padding-top:18px; border-top:1px solid var(--border); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px">
+      <small>© <span id="y"></span> ComplySquare. All rights reserved.</small>
+      <small>Made for clarity & compliance.</small>
+    </div>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
